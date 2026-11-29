@@ -1,6 +1,23 @@
 # Installation
 
-For now EQ-Linux-Parse is built from source. It takes a minute or two.
+## The easy way: the AppImage
+
+Download **`EQ-Linux-Parse-x86_64.AppImage`** from the [releases page](https://github.com/Rizilla-OG/EQ-Linux-Parse/releases). It's a single file with the program and everything it needs inside, so there's nothing to install.
+
+```sh
+chmod +x EQ-Linux-Parse-x86_64.AppImage
+./EQ-Linux-Parse-x86_64.AppImage
+```
+
+It's built on Ubuntu 22.04, so it runs on nearly any distro from the last few years (it needs glibc 2.34 or newer): Ubuntu 22.04+, Mint 21+, Debian 12+, Fedora 35+, Arch, CachyOS, Manjaro, the Steam Deck and more. To update, download the new one and replace the file; your settings live outside it.
+
+If it complains about FUSE, install it (`libfuse2` on Ubuntu/Debian, `fuse2` on Arch, `fuse` on Fedora), or run it with `--appimage-extract-and-run`.
+
+It's **beta** software for now. Voices aren't bundled; see the end of this page.
+
+## Building from source
+
+Building takes a minute or two.
 
 ## What you need
 
@@ -31,11 +48,19 @@ cmake --build build -j
 ./build/eq-linux-parse
 ```
 
-## Updating
+## Updating a source build
 
 ```sh
 git pull
 cmake --build build -j
+```
+
+## Making the AppImage yourself
+
+Install podman and run `tools/make_appimage.sh`. It builds inside an Ubuntu 22.04 container and writes `dist/EQ-Linux-Parse-x86_64.AppImage`. If your network can't reach `archive.ubuntu.com`, point it at another mirror:
+
+```sh
+UBUNTU_MIRROR=http://mirror.math.princeton.edu/pub/ubuntu tools/make_appimage.sh
 ```
 
 Your settings, triggers and history live outside the source folder (see [[Files and Data]]), so updating never touches them.
