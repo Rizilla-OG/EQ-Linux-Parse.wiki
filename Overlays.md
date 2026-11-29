@@ -46,6 +46,8 @@ Text alerts show for a few seconds (Settings > Alerts), under the bars.
 
 ## Floating combat text
 
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/fct-live.png" width="249" alt="Floating combat text over the game while placing it: your crit up the middle in gold, damage taken on the left in red, a heal on the right in green, a dodge as a word">
+
 **Overlay > Floating combat text.** Numbers rise and fade: your damage up the middle (crits bigger, in gold), damage you take on the left in red, heals on you on the right in green, misses and avoids as words. Hits EverQuest writes in the same second start a moment apart, alternating sides, so they don't stack.
 
 ## Wayland
