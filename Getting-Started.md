@@ -1,5 +1,7 @@
 # Getting Started
 
+The first time you start it, a **setup window** walks you through the steps below: your log, a voice (with a one-click download of Piper) and the overlays. You can open it again any time from **File > Setup**. The rest of this page covers the same ground in more detail.
+
 ## 1. Turn on logging in EverQuest
 
 Type `/log on` in game. EverQuest writes `eqlog_<Character>_<server>.txt` in its `Logs` folder and keeps adding to that one file forever.

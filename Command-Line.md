@@ -3,7 +3,8 @@
 ```
 eq-linux-parse [--log FILE] [--player NAME] [--import PACK] [--replay N]
                [--shot DIR] [--fight N] [--fights 1,2,3] [--day YYYY-MM-DD] [--tab N] [--person NAME]
-               [--triggers] [--log-window] [--spawns] [--exp] [--report] [--bests] [--settings] [--last-death]
+               [--triggers] [--log-window] [--spawns] [--exp] [--report] [--bests] [--settings] [--setup] [--last-death]
+eq-linux-parse --fetch-voice
 ```
 
 | Option | Does |
@@ -17,7 +18,8 @@ eq-linux-parse [--log FILE] [--player NAME] [--import PACK] [--replay N]
 | `--day YYYY-MM-DD` | show a day from history |
 | `--tab N` | main window tab (0 Damage, 1 Healing, 2 Tanking, 3 Charts, 4 Timeline, 5 Hits & deaths, 6 Casts, 7 NPCs) |
 | `--person NAME` | pick a player in the tab |
-| `--triggers`, `--log-window`, `--spawns`, `--exp`, `--report`, `--bests`, `--settings` | open that window |
+| `--triggers`, `--log-window`, `--spawns`, `--exp`, `--report`, `--bests`, `--settings`, `--setup` | open that window |
+| `--fetch-voice` | download Piper and the Amy voice, fix the voice, and quit |
 | `--last-death` | show your last death's recap |
 
 `--shot` never saves history, spawns or bests, and keeps quiet.
