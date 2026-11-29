@@ -1,8 +1,12 @@
 # Installation
 
-## The easy way: the AppImage
+**We recommend [building from source](#building-from-source).** It takes a minute or two, and it's good Linux practice not to run programs you didn't build or can't check, from us or anyone else. The AppImage is there if you'd rather not, below.
+
+## The quick way: the AppImage
 
 Download **`EQ-Linux-Parse-x86_64.AppImage`** from the [releases page](https://github.com/Rizilla-OG/EQ-Linux-Parse/releases). It's a single file with the program and everything it needs inside, so there's nothing to install.
+
+Check it first: `sha256sum EQ-Linux-Parse-x86_64.AppImage` should print the checksum in the release notes. Then:
 
 ```sh
 chmod +x EQ-Linux-Parse-x86_64.AppImage
