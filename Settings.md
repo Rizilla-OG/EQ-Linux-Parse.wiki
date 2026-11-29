@@ -10,7 +10,7 @@
 ## Overlay
 - show the DPS meter, lock in place, hide the meter when there's no fight
 - what it shows (damage, healing, tanking), rows, background opacity
-- frame rate in fights (10 to 60, default 30)
+- overlay frame rate in fights (10 to 60, default 30): how often the meter, alerts and combat text redraw
 - the exp and AA line
 - floating combat text
 
