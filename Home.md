@@ -1,1 +1,31 @@
-Welcome to the EQ-Linux-Parse wiki!
+# EQ-Linux-Parse wiki
+
+EQ-Linux-Parse reads the log file EverQuest writes as you play and turns it into damage, healing and tanking meters, a see-through overlay, spoken trigger alerts, timers and reports. It runs natively on Linux, next to EverQuest under Proton or Wine.
+
+## Start here
+
+1. [[Installation]]: build it and get a voice for alerts
+2. [[Getting Started]]: turn on logging, open your log, place the overlays
+3. [[Main Window]]: the meters and every tab
+4. [[Triggers]]: alerts, timers and trigger packs
+
+## Everything else
+
+| Page | What's on it |
+|---|---|
+| [[Overlays]] | DPS meter, Alerts window, extra alert windows, floating combat text, locking |
+| [[Timers]] | mob spells, buffs on you, your spells on others, recasts, spawns, zones that stop buffs |
+| [[Raid Tools]] | raid night report, death recap, personal bests, experience and AA rates |
+| [[Log Window]] | chat by channel, whole-log search, loot, rolls |
+| [[Boxing]] | triggers and parses from your other characters' logs |
+| [[Speech]] | Piper and espeak-ng, volume, speed |
+| [[Sharing]] | copy for chat, copy table, copy image, webhooks |
+| [[Settings]] | every setting, section by section |
+| [[Files and Data]] | where everything is kept, plain-text formats |
+| [[Command Line]] | options, screenshots without a window |
+| [[FAQ and Troubleshooting]] | Wayland, big logs, missing voices, odd numbers |
+| [[Building and Contributing]] | source layout, tests, code style |
+
+## Getting help
+
+Questions go in [Discussions](https://github.com/Rizilla-OG/EQ-Linux-Parse/discussions) (Q&A). Bugs go in [Issues](https://github.com/Rizilla-OG/EQ-Linux-Parse/issues), with the log lines involved if you can.

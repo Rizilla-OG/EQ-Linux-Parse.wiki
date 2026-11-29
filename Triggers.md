@@ -1,0 +1,70 @@
+# Triggers
+
+A trigger watches the log for a line and then shows text, speaks, plays a sound and/or starts a timer. Open **Triggers > Edit triggers...**.
+
+## The editor
+
+Folders on the left (tick a folder to turn its triggers on or off), the picked trigger on the right. **Test** tries the pattern against a line you type; **Test on my log** runs it over your log and shows what it would have matched. **Save** keeps your changes.
+
+## Patterns
+
+Plain text matches anywhere in the line, in any case. Tick **Regex** for full PCRE2. Both can use these codes:
+
+| Code | Matches, and shows again as |
+|---|---|
+| `{C}` | your character's name |
+| `{S}` `{S1}`... | any text: `{S}` in the outputs |
+| `{N}` `{N1}`... | a whole number |
+| `{N>=50}` `{10<=N2<20}` | a number that must pass the test |
+| `{TS}` | a time like `90`, `1:30` or `2m:10s`; it sets the timer's length |
+| `(?<who>...)` | a regex named group: `{who}` |
+| `{L}` | the whole line |
+| `{COUNTER}` | how many times it fired in a row (gaps under 10 s) |
+| `{var:name}` | a variable another trigger set or counted |
+
+**Line before**: a second pattern the line just before must match.
+
+## What a trigger does
+
+- **Show**: text in the Alerts window (or its own **Window**)
+- **Say**: spoken (see [[Speech]])
+- **Sound**: a sound file, played through PipeWire
+- **Timer**: seconds (or `{TS}`), a bar name, a warning some seconds before the end with its own text and speech, a **cancel** line that ends it early, and what to do when it fires again: restart the bar, or ignore the new one
+- **Lockout**: don't fire again for this long
+- **Priority**: urgent ones show in red and cut off other speech
+- **Characters**: only for these characters (`Rizilla, Fennick`), empty for everyone
+- **Variable**: set, add (count) or clear one, shown as `{var:name}`
+- **Only if**: a condition on a variable, like `adds >= 3` or `phase == two`
+- **Webhook**: post its text to a Discord webhook (https only)
+
+## Example: a boss AE
+
+```
+Pattern   {S} begins casting Shadow Tempest
+Show      TEMPEST - spread out!
+Say       Tempest, spread
+Window    Raid calls
+Timer     30 s  "Next Shadow Tempest"
+          warn at 5 s: "Tempest in five"
+```
+
+## Importing packs
+
+**Import...** in the editor takes:
+
+- **EQLogParser** `.tgf` packs (also `.tgf.gz`), with folders, timers, warnings, cancel lines, sounds and speech. A 2,700-trigger raid pack runs with no slowdown.
+- **GINA** `.gtp` packages.
+
+Imported triggers come in **switched off**; tick the folders you want, then Save. A pack's webhook URL is never imported, so a pack can't send your log anywhere.
+
+## Triggers you don't need to write
+
+These come built in, no trigger needed (see [[Timers]]):
+
+- mob spells: a named mob begins casting, its spell is timed from the game's spell file
+- buffs fading on you, and "worn off" when your buff drops off someone
+- your spells on others, recasts, spawns
+
+## Stopping speech
+
+**Silence** in the editor stops speech and every running trigger timer.

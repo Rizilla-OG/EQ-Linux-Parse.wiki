@@ -1,0 +1,35 @@
+# Files and Data
+
+Everything is plain text, so you can back it up, read it or share it.
+
+## `~/.config/eq-linux-parse/`
+
+| File | Holds |
+|---|---|
+| `eq-linux-parse.ini` | every setting, window places |
+| `triggers.txt` | your triggers |
+| `pets.txt` | pets and their owners |
+| `classes.txt` | players' classes |
+| `mob_spells.txt` | named mobs' spells and their timing |
+| `buffs.txt` | which buffs alert or show a bar |
+| `buff_casters.txt` | how long each caster's buffs last on you |
+| `my_spell_lengths.txt` | how long your spells last on others, per character |
+| `spells_on_others.txt` | which of your spells on others show and warn |
+| `worn_off.txt` | which spells say "worn off" |
+| `spawns.txt` | spawn timers: zone, mob, respawn, last kill |
+| `bests.txt` | personal bests |
+
+## `~/.local/share/eq-linux-parse/`
+
+| Path | Holds |
+|---|---|
+| `history/` | fight history, one file per day |
+| `archive/` | archived old parts of logs (gzipped) |
+| `piper/`, `voices/` | the Piper program and voices |
+
+## What it reads
+
+- your `eqlog_<Character>_<server>.txt`
+- EverQuest's `spells_us.txt` and `spells_us_str.txt` (in the game folder, next to `Logs`) for buff, spell and recast lengths
+
+It never touches the game itself, its memory or its network traffic.
