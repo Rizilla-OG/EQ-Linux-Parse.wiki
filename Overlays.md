@@ -48,6 +48,8 @@ Text alerts show for a few seconds (Settings > Alerts), under the bars.
 
 <img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/fct-live.png" width="249" alt="Floating combat text over the game while placing it: your crit up the middle in gold, damage taken on the left in red, a heal on the right in green, a dodge as a word">
 
+*Unlocked, while you place it: the gold frame, the title and the sample numbers show where everything will go. Drag it where you want it, resize it from the corner, then choose **Overlay > Lock in place**. Locked, the frame and samples disappear: only real numbers show, over the game, and your clicks go straight through to EverQuest.*
+
 **Overlay > Floating combat text.** Numbers rise and fade: your damage up the middle (crits bigger, in gold), damage you take on the left in red, heals on you on the right in green, misses and avoids as words. Hits EverQuest writes in the same second start a moment apart, alternating sides, so they don't stack.
 
 ## Wayland
