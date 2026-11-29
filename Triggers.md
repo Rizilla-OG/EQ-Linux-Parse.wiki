@@ -57,6 +57,8 @@ Timer     30 s  "Next Shadow Tempest"
 
 Imported triggers come in **switched off**; tick the folders you want, then Save. A pack's webhook URL is never imported, so a pack can't send your log anywhere.
 
+Packs are never fully trusted: odd numbers in them (huge, negative, not a number) are brought into sensible ranges, a pattern that would take forever on a line gives up on that line instead of freezing the app, and a file that unpacks to over 256 MB is refused.
+
 ## Sharing your triggers
 
 **Export...** in the editor saves triggers as a pack: everything, only the switched-on ones, or one folder and the folders inside it. It's EQLogParser's own format (`.tgf.gz`), so your guildmates can import it in EQLogParser on Windows or EQ-Linux-Parse on Linux.

@@ -27,6 +27,15 @@ See [[Speech]]: delete the longer-than-one-character keys from the voice's `phon
 ### No voice at all
 Pick a voice in Settings > Voice and press **Say hello**. The line beside it says what's missing (no Piper folder, no voice file, no espeak-ng).
 
+### There's no tray icon
+Install the AppIndicator library (`libayatana-appindicator` on Arch) and restart. On GNOME you also need the AppIndicator extension. See [[Installation]].
+
+### I started it again and only the old window came up
+That's on purpose: one copy at a time. A second start brings the running one to the front.
+
+### Can I show a fight to someone who doesn't have the parser?
+Yes: Replay tab, **Export replay...**. It's one web page that opens in any browser. See [[Fight Replay]].
+
 ### Does anything leave my computer?
 No. No accounts, no telemetry, no update checks. The only exception is a webhook you set up yourself.
 

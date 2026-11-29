@@ -6,6 +6,7 @@
 - the log being followed, **Open log...**, **Follow newest live log**
 - class colors, class tags, hiding fights under 1k damage
 - text size (takes effect next start)
+- **Tray**: closing the window keeps it running in the tray (see [[Installation]] for what the tray needs)
 
 ## Overlay
 - show the DPS meter, lock in place, hide the meter when there's no fight
@@ -36,7 +37,7 @@
 
 ## Sharing
 - the Copy for chat format
-- the raid night report's webhook
+- the raid night report's webhook (posts go out part by part, in order)
 
 ## Boxing
 - add other characters' fights to the parse, **Characters...**

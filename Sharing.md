@@ -23,6 +23,10 @@ Every player and column, tab separated, for a spreadsheet.
 
 The meter table as a PNG on the clipboard, to paste in Discord.
 
+## Export a replay
+
+The **Replay** tab's **Export replay...** saves the fight as one web page anyone can open in a browser, with no install. See [[Fight Replay]].
+
 ## Webhooks
 
-Triggers can post their text to a Discord webhook, and the raid night report has a **Post** button. Webhooks must be `https://`. At most 5 posts go out in 10 seconds, and `--replay` never posts. A trigger pack's webhook URL is never imported.
+Triggers can post their text to a Discord webhook, and the raid night report has a **Post** button. Webhooks must be `https://`. Trigger posts are limited to 5 in 10 seconds; the raid report's parts go out one after another, in order, none dropped. `--replay` never posts. A trigger pack's webhook URL is never imported.

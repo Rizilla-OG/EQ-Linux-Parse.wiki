@@ -9,7 +9,25 @@
 - **Loot**: who looted what, from whom.
 - **Attendance**: who was at how many kills.
 
-**Copy text** copies it ready for Discord. **Copy image** copies the window as a picture. **Post** sends it to the webhook you set (split to fit Discord's 2,000 characters).
+**Copy text** copies it ready for Discord. **Copy image** copies the window as a picture. **Post** sends it to the webhook you set, split to fit Discord's 2,000 characters; the parts go out one after another, in order, and the window counts down the parts still to go.
+
+## Buff check
+
+**Log > Buff check...** Who's missing your raid's key buffs.
+
+**Key buffs...** sets the buffs as groups, `label=spell,spell;label=spell`. Any spell in a group counts, for example `Haste=Celerity,Swift Like the Wind;SoW=Spirit of Wolf`. A spell name that isn't a buff in the game's spell file is pointed out.
+
+The list is everyone who fought or healed in the last 30 minutes, and you, with each group's time left or **not seen** / **ran out**. The line under it sums it up ("3 missing Haste, 1 low on SoW"), and **Say it** speaks that line.
+
+It works from the "lands on someone else" text EverQuest shows ("Brakka feels much faster."). The log never says when a buff leaves someone else, so this is an estimate: "not seen" means no landing was seen (out of range, filtered, or before you logged in), not that they surely lack it.
+
+## Loot helper
+
+**Log > Loot helper...** Who's won what, and who's due.
+
+Every loot line is kept for good in `~/.local/share/eq-linux-parse/loot.txt`, so a month of loot builds up even though only the newest part of the log is read. Reading the same lines again adds nothing.
+
+One row per player: items won, raid nights attended (a night counts when they were in a named kill), nights since their last item, and that item. Whoever has the most nights per item comes first: the people who are due. Search by name or item, keep to **Only loot from named mobs**, and **Copy as text** for Discord.
 
 ## Death recap
 

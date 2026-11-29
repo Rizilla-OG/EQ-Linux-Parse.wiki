@@ -24,8 +24,15 @@ Everything is plain text, so you can back it up, read it or share it.
 | Path | Holds |
 |---|---|
 | `history/` | fight history, one file per day |
+| `loot.txt` | every loot line seen, kept for the loot helper |
 | `archive/` | archived old parts of logs (gzipped) |
 | `piper/`, `voices/` | the Piper program and voices |
+
+## Backing up and moving to a new computer
+
+**File > Back up settings...** saves one `.zip` with your settings, triggers, timers, pets, classes, personal bests, loot and fight history. **File > Restore settings...** puts a backup back: the app reads the whole zip first and changes nothing if it's damaged, then closes, swaps the files in and starts again. Piper, voices and archived logs aren't in a backup; they're easy to get back.
+
+A webhook URL is kept in your settings, so treat a backup like your settings: don't post it publicly.
 
 ## What it reads
 

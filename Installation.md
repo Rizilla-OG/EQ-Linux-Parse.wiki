@@ -59,6 +59,20 @@ git pull
 cmake --build build -j
 ```
 
+## Arch package (menu entry and icon)
+
+An AUR package is ready and will be published once the AUR reopens after its malware incidents. Until then, from the source folder:
+
+```sh
+tools/update_install.sh --build
+```
+
+It builds the same package from your copy of the source (running the tests on the way) and prints the `sudo pacman -U ...` line to install it. That gives you `/usr/bin/eq-linux-parse`, a menu entry with the shield-and-bars icon, and pacman knows about it. Run it again after a `git pull` to update; `sudo pacman -R eq-linux-parse` removes it. Your settings are never touched.
+
+## Automatic builds
+
+Every change pushed to GitHub is built by [GitHub Actions](https://github.com/Rizilla-OG/EQ-Linux-Parse/actions/workflows/build.yml): SDL3 and the app are built inside Ubuntu 22.04, the whole test suite runs, and the AppImage is kept with that run (signed in to GitHub, open a run and look under **Artifacts**). When a version is tagged, the same build puts the AppImage and its SHA-256 checksum on that version's release.
+
 ## Making the AppImage yourself
 
 Install podman and run `tools/make_appimage.sh`. It builds inside an Ubuntu 22.04 container and writes `dist/EQ-Linux-Parse-x86_64.AppImage`. If your network can't reach `archive.ubuntu.com`, point it at another mirror:
@@ -77,5 +91,13 @@ Triggers can speak. Pick one or both; see [[Speech]] for details.
 - **espeak-ng** (robotic, tiny): `sudo pacman -S espeak-ng`
 
 Sound files play through `pw-play` (PipeWire).
+
+## The system tray (optional)
+
+With the AppIndicator library installed (`libayatana-appindicator` on Arch, `libayatana-appindicator3-1` on Ubuntu/Debian) there's a tray icon: show the window, lock the overlays, switch the DPS meter or Alerts window, silence speech, quit. Closing the window then keeps it running in the tray (Settings > General). Without the library there's no tray icon, and everything else works the same.
+
+## One copy at a time
+
+Only one EQ-Linux-Parse runs at a time. Starting it again (from the menu, say) brings the running one's window to the front instead of opening a second.
 
 Next: [[Getting Started]]

@@ -7,6 +7,7 @@
 
 **Using it**
 - [[Main Window]]
+- [[Fight Replay]]
 - [[Overlays]]
 - [[Triggers]]
 - [[Timers]]
