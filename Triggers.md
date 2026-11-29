@@ -57,6 +57,12 @@ Timer     30 s  "Next Shadow Tempest"
 
 Imported triggers come in **switched off**; tick the folders you want, then Save. A pack's webhook URL is never imported, so a pack can't send your log anywhere.
 
+## Sharing your triggers
+
+**Export...** in the editor saves triggers as a pack: everything, only the switched-on ones, or one folder and the folders inside it. It's EQLogParser's own format (`.tgf.gz`), so your guildmates can import it in EQLogParser on Windows or EQ-Linux-Parse on Linux.
+
+Things that could be private stay out of a shared pack: webhook addresses are never written, sounds go by file name only (not the folder on your disk), and per-character limits are left off.
+
 ## Triggers you don't need to write
 
 These come built in, no trigger needed (see [[Timers]]):
