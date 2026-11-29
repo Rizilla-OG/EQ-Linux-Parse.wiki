@@ -1,5 +1,7 @@
 # Settings
 
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/settings.png" width="560" alt="The settings window, General section">
+
 **File > Settings...** has every setting, in sections. Changes save at once. The menus keep quick toggles for the common ones.
 
 ## General

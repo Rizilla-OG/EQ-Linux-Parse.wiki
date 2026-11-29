@@ -21,6 +21,8 @@ Every player and column, tab separated, for a spreadsheet.
 
 ## Copy image
 
+<img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/damage.png" width="520" alt="What Copy image copies: the meter table">
+
 The meter table as a PNG on the clipboard, to paste in Discord.
 
 ## Export a replay

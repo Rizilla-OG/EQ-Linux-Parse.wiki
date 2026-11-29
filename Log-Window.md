@@ -1,5 +1,7 @@
 # Log Window
 
+<img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/logwin.png" width="700" alt="The log window: chat by channel, search, loot, rolls">
+
 **Log > Chat and search...** Four tabs.
 
 ## Chat

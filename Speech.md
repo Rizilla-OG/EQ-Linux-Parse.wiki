@@ -12,6 +12,8 @@ Triggers and built-in alerts can speak. Pick the voice in **Settings > Voice** o
 
 ## Installing Piper
 
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/setup.png" width="560" alt="The setup window has a one-click Piper download">
+
 **The easy way:** **File > Setup** has a **Download Piper and a voice** button. It fetches Piper and the "Amy" voice (about 90 MB, from Piper's GitHub page and Hugging Face) into `~/.local/share/eq-linux-parse`, fixes the voice file for Piper (see below), switches to Piper and says hello. Nothing downloads until you click it. `eq-linux-parse --fetch-voice` does the same without a window.
 
 **By hand:**

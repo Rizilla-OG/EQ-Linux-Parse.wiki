@@ -2,6 +2,8 @@
 
 ## Fight list (left)
 
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/fight-search.png" width="360" alt="The fight list with "acolyte" typed in the search box">
+
 Every fight in the open log, newest first. Each mob is its own fight: a fight starts with the first hit and closes when the mob dies or after 15 seconds of quiet.
 
 - **Click** a fight to see it.
@@ -29,6 +31,16 @@ The fight's name, length, total and raid DPS, and the share buttons: **Copy for 
 | **Casts** | who cast what and how often; spells, songs and abilities counted apart. |
 | **NPCs** | each mob's damage taken, avoidance, resists, taunts and who hurt it most. |
 | **Replay** | play the fight back second by second; see [[Fight Replay]]. |
+
+### What each tab looks like
+
+| | |
+|---|---|
+| **Damage**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/damage.png" width="520" alt="Damage tab"> | **Healing**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/healing.png" width="520" alt="Healing tab"> |
+| **Tanking**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/tanking.png" width="520" alt="Tanking tab"> | **Charts**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/charts.png" width="520" alt="Charts tab"> |
+| **Timeline**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/timeline.png" width="520" alt="Timeline tab"> | **Hits & deaths**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/deaths.png" width="520" alt="Hits and deaths tab"> |
+| **Casts**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/casts.png" width="520" alt="Casts tab"> | **NPCs**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/npcs.png" width="520" alt="NPCs tab"> |
+| **Several fights combined**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/combined.png" width="520" alt="Several fights combined"> | **Replay**<br><img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/replay.png" width="520" alt="Replay tab"> |
 
 Class tags ("SHM", "WIZ") and class colors come from `/who` lines and from the spells people cast. You are outlined in gold. A wrong guess? **Right-click** the name on a meter and pick their class, or **Don't know (guess again)**.
 

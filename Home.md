@@ -2,6 +2,8 @@
 
 EQ-Linux-Parse reads the log file EverQuest writes as you play and turns it into damage, healing and tanking meters, a see-through overlay, spoken trigger alerts, timers and reports. It runs natively on Linux, next to EverQuest under Proton or Wine.
 
+![EQ-Linux-Parse: the main window with its meters, and the overlays over the game](https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/hero.jpg)
+
 ## Start here
 
 1. [[Installation]]: build it and get a voice for alerts

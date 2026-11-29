@@ -24,6 +24,10 @@ The dropdown next to the speeds picks the view:
 | **What each did** | each player's last 20 seconds as a strip (melee on top, spells in the middle, heals at the bottom, a dim band where only a DoT ticked), and what they did that second in words: "slash x2 1680, 1 miss", "casts Glacial Lance", "heals Brakka 511 (Radiant Mending)". Nothing? It says how long they've been idle |
 | **Casts** | who cast what and when: a lane across the whole fight with a tick per cast (hover for the spell), and their latest spells with how long ago, newest caster on top |
 
+| What each did | Casts |
+|---|---|
+| <img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/replay-doing.png" width="520" alt="What each did"> | <img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/replay-casts.png" width="520" alt="Casts"> |
+
 On the right, always: the last 5 seconds of hits, heals, casts and deaths, and who was engaged (hit or healed in the last 6 seconds).
 
 Pets count for their owners, as on the meters, and at the fight's end the totals match the Damage tab exactly.

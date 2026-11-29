@@ -4,6 +4,8 @@ Every timer shows as a bar in the Alerts window. Most need no setup: they come f
 
 ## Mob spells
 
+<img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/alerts-raid-live.png" width="300" alt="A countdown to the boss's next Shadow Tempest in an alert window">
+
 When a named mob begins casting, it's shown and spoken, no trigger needed. The gaps between its casts (your whole log counts) teach how often that mob casts that spell, and when it comes at a steady pace a "next cast" bar starts, with a warning 5 seconds before it runs out. Spells with no steady pace get no bar, and if they come often they're shown but not spoken. Lines one of your own triggers already handled stay quiet. You can mute a spell or fix its timer in the trigger editor's **Mob spells** tab; it's all kept in `mob_spells.txt`. Settings > Timers > **Mob spell alerts**.
 
 ## Buffs on you
@@ -31,6 +33,8 @@ EverQuest stops buffs counting down in the Nexus, the Plane of Knowledge, the Ba
 Your spells and disciplines with a reuse of 10 seconds or more (from the spell file) get a bar until they're ready again, then a "**ready**" alert, spoken for reuses of a minute or more. A fizzle or interrupt drops the bar. Timers still running come back after a restart. Settings > Timers.
 
 ## Spawn timers
+
+<img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/spawns.png" width="640" alt="Spawn timers window">
 
 **Log > Spawn timers...** Every named mob killed by a player or pet is noted with the zone you were in. The shortest time between two kills of the same mob becomes its respawn (at least 2 minutes, so two up at once don't count), or type one in (`6:40`, `18` for minutes, `1:02:00`).
 

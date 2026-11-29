@@ -1,5 +1,7 @@
 # Getting Started
 
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/setup.png" width="640" alt="The first-run setup window: your log, a voice, the overlays">
+
 The first time you start it, a **setup window** walks you through the steps below: your log, a voice (with a one-click download of Piper) and the overlays. You can open it again any time from **File > Setup**. The rest of this page covers the same ground in more detail.
 
 ## 1. Turn on logging in EverQuest
@@ -17,6 +19,8 @@ On start it reads the last 128 MB of the log (about two seconds), so recent figh
 The overlays sit on top of the game window. Fullscreen EverQuest covers them, so use windowed or borderless windowed mode.
 
 ## 4. Place the overlays
+
+<img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/overlay-live.png" width="300" alt="The DPS meter, locked over the game"> <img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/alerts-live.png" width="380" alt="The Alerts window over the game">
 
 The overlays start **unlocked**: each shows a gold frame and sample text. Drag them where you want them and resize from the corner, then choose **Overlay > Lock in place**. Locked, they're see-through, the mouse clicks straight through to EverQuest, and they're invisible while they have nothing to show.
 

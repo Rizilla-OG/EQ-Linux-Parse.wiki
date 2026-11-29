@@ -4,6 +4,8 @@ A trigger watches the log for a line and then shows text, speaks, plays a sound 
 
 ## The editor
 
+<img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/triggers.png" width="700" alt="The trigger editor">
+
 Folders on the left (tick a folder to turn its triggers on or off), the picked trigger on the right. **Test** tries the pattern against a line you type; **Test on my log** runs it over your log and shows what it would have matched. **Save** keeps your changes.
 
 ## Patterns
