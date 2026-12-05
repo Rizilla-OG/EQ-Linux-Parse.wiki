@@ -22,19 +22,22 @@
 - death recap, **Show my last death**
 - **Alert windows...**, **Edit triggers...**
 
+## General: tray
+- **Start hidden**: the main window starts in the tray (minimized with no tray icon)
+- closing the window keeps it running in the tray
+
 ## Voice
 - engine, volume, speed, Say hello, Silence
 - Piper folder and voice file
 
 ## Timers
-- mob spell alerts
+- melee range coach
 - recast timers, and saying when they're ready
 - your spells on others, and the warning before they fade
 - spawn bars, saying when one is up, timing every mob
 
 ## Buffs
 - fading alerts and how many seconds before, buff bars, **Choose buffs...**
-- **Learned lengths**: counts and Reset (see [[Timers]])
 - zones that stop buffs
 
 ## Sharing

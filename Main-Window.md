@@ -22,7 +22,7 @@ The fight's name, length, total and raid DPS, and the share buttons: **Copy for 
 
 | Tab | Shows |
 |---|---|
-| **Damage** | per player: total, DPS, share, melee, spell/DoT, damage shield, biggest hit. Click a name for their abilities. |
+| **Damage** | per player: total, DPS, share, melee, spell/DoT, damage shield, biggest hit. Click a name for their abilities, each with its kind (Melee, Direct Damage, DoT Tick, Proc, Bane, Damage Shield, Reverse DS); **By type** adds them up per kind. It also shows how much of the fight they spent swinging, and for you how many swings failed for range or sight. |
 | **Healing** | per healer: healed, heals per second, overheal. Pick one to see heals by spell and whom they healed. |
 | **Tanking** | damage taken, and swings avoided by miss, dodge, parry, riposte and block. Pick one to see who hit them. |
 | **Charts** | damage, healing or damage taken per second across the fight (smoothing, top players or picked ones), and a hit-size chart with crits in gold. |

@@ -10,4 +10,4 @@ Triggers can be limited to some characters with **Characters** in the trigger ed
 
 **Add their fights to the parse** (in the Characters window, or Settings > Boxing) counts each ticked character from **their own log**: what they did, and what was done to them. Their lines in your log aren't counted, so nothing counts twice. Your own log often misses some of their hits (range, filters), so their numbers come out whole.
 
-This works on live lines from the moment they're ticked. Each character's spells on others and recast timers are learned per character.
+This works on live lines from the moment they're ticked. Each character's spells on others and recast timers are kept per character.

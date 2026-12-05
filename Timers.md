@@ -4,25 +4,21 @@ Every timer shows as a bar in the Alerts window. Most need no setup: they come f
 
 ## Mob spells
 
-<img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/alerts-raid-live.png" width="300" alt="A countdown to the boss's next Shadow Tempest in an alert window">
+Mob spells are timed by your triggers (see [[Triggers]]): import a raid pack, or right-click a cast line in the [[Log Window]] to make a trigger from it. Since v0.2.1 nothing is learned or timed on its own.
 
-When a named mob begins casting, it's shown and spoken, no trigger needed. The gaps between its casts (your whole log counts) teach how often that mob casts that spell, and when it comes at a steady pace a "next cast" bar starts, with a warning 5 seconds before it runs out. Spells with no steady pace get no bar, and if they come often they're shown but not spoken. Lines one of your own triggers already handled stay quiet. You can mute a spell or fix its timer in the trigger editor's **Mob spells** tab; it's all kept in `mob_spells.txt`. Settings > Timers > **Mob spell alerts**.
+## Your buffs and disciplines
 
-## Buffs on you
+Your own buffs are found through the spell file and timed for as long as it says. A buff counts as yours when you began casting it just before it landed, or when every spell with that landing text is self-only (disciplines, self AAs: they have no cast line, and nobody else can put them on you). A "**<buff> fading**" alert comes before it wears off (Settings > Buffs: how many seconds before). Bars are optional; pick which buffs alert or show a bar in the trigger editor's **Buffs** tab.
 
-Every buff that lands on you is found through the spell file. A "**<buff> fading**" alert comes before it wears off (Settings > Buffs: how many seconds before). Bars are optional. Debuffs are off by default; pick which buffs alert or show a bar in the trigger editor's **Buffs** tab.
-
-**Real lengths are learned.** How long a buff really lasts depends on who cast it: their level, focus items and AAs. When "Druey begins casting Haste" comes just before Haste lands on you, the length learned is Druey's. When the caster isn't seen, the shortest length anyone's lasted is used, so the warning comes early rather than late.
+Buffs other people put on you get no timer here: make a trigger if you want one. Each discipline you start also gets a green mark on the [[Fight Replay]] scrub bar.
 
 ## Your spells on others
 
-Your mez, slow, DoTs and buffs on others get purple bars, with "**fading on <target>**" warnings (Settings > Timers). When your buff wears off a player you get "**<spell> worn off <name>**".
+Your mez, slow, DoTs and buffs on others get purple bars, as long as the spell file says, with "**fading on <target>**" warnings (Settings > Timers). When your buff wears off a player you get "**<spell> worn off <name>**".
 
-Their real length is learned from "Your X spell has worn off of Y": the longest believable run per spell and per character. A mez broken early by damage doesn't count.
+## Melee range coach
 
-## Learned lengths after a gear upgrade
-
-**Settings > Buffs > Learned lengths** shows how many are learned and has a **Reset** for buffs on you and for your spells on others, to learn them again after an upgrade.
+Three "Your target is too far away" (or "You cannot see your target") within 6 seconds and it says "**too far**" (or "**can't see**"), at most every 15 seconds. Settings > Timers > Melee > **Range coach**.
 
 ## Zones that stop buffs
 

@@ -29,7 +29,6 @@ It redraws 30 times a second during a fight (10 to 60 in Settings > Overlay) and
 **Triggers > Show alerts window.** Trigger text alerts and every timer bar:
 
 - trigger timers
-- mob spells (named mobs casting)
 - your spells on others (purple)
 - buffs on you (optional bars, green)
 - spawn timers and recast timers
@@ -42,7 +41,7 @@ Text alerts show for a few seconds (Settings > Alerts), under the bars.
 
 <img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/alerts-raid-live.png" width="360" alt="A second alert window showing a raid countdown">
 
-**Triggers > Alert windows...** adds named windows like "Raid calls". In the trigger editor, each trigger's **Window** picks where its text and bar show. Mob spell, buff and other characters' bars stay in the main Alerts window. A removed window's alerts fall back to the main one.
+**Triggers > Alert windows...** adds named windows like "Raid calls". In the trigger editor, each trigger's **Window** picks where its text and bar show. Buff and other characters' bars stay in the main Alerts window. A removed window's alerts fall back to the main one.
 
 ## Floating combat text
 

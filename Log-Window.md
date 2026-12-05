@@ -12,6 +12,8 @@ Chat by channel: tells, group, raid, guild, say, out of character, auctions and 
 
 Searches the whole log file, not just the last 128 MB, in the background. Plain text or regex, newest first.
 
+Right-click any line (here, or what was said in Chat) > **Make trigger from this line**; see [[Triggers]].
+
 ## Loot
 
 Every loot line: when, who, how many, what and from which corpse. Filter by name or item.

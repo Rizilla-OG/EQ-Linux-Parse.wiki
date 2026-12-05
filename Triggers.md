@@ -71,9 +71,12 @@ Things that could be private stay out of a shared pack: webhook addresses are ne
 
 These come built in, no trigger needed (see [[Timers]]):
 
-- mob spells: a named mob begins casting, its spell is timed from the game's spell file
-- buffs fading on you, and "worn off" when your buff drops off someone
+- your own buffs and disciplines fading, and "worn off" when your buff drops off someone
 - your spells on others, recasts, spawns
+
+## A trigger from a log line
+
+Right-click a line in the [[Log Window]] (Search, or what was said in Chat) > **Make trigger from this line**. Your name becomes `{C}` and each number `{N}`, `{N2}`..., so the same line with other numbers fires too. It lands unsaved in a "From the log" folder; set what it shows or says, then Save.
 
 ## Stopping speech
 

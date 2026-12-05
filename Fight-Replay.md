@@ -8,7 +8,7 @@ The **Replay** tab in the main window plays a fight back a second at a time: how
 
 - **< 1s** and **1s >** step one second back or forward. **Play** plays from where you are (from the start if you're at the end).
 - **1x 2x 5x 10x** set the speed.
-- The **bar** under the buttons scrubs through the fight. The marks below it are the boss's casts (purple) and deaths (red): hover one to see what it was, click it to jump there.
+- The **bar** under the buttons scrubs through the fight. The marks below it are the boss's casts (purple), deaths (red) and your disciplines (green): hover one to see what it was, click it to jump there.
 - The **clock** shows where you are and how long the fight was.
 
 A finished fight opens at its end, so you see the final numbers first. The fight going on right now can be replayed too, up to the last line read.
@@ -20,7 +20,7 @@ The dropdown next to the speeds picks the view:
 | View | Shows |
 |---|---|
 | **Damage**, **Healing**, **Taken** | the meter as it stood at that second, each player's rate over the last 10 seconds, and how their place changed (+1, -2) |
-| **Damage by spell**, **Healing by spell** | the same, one row per player's spell or ability ("Glacial Lance, Orrin"). A pet's attacks show as "bite (pet)" under its owner |
+| **Damage by ability**, **Healing by spell** | the same, one row per player's spell or ability, with its kind: "Punch (Melee)", "Glacial Lance (DD)", "Wither of Ages (DoT)", "Thorns (DS)", procs and bane too. A pet's attacks show as "Bite (Melee) (pet)" under its owner |
 | **What each did** | each player's last 20 seconds as a strip (melee on top, spells in the middle, heals at the bottom, a dim band where only a DoT ticked), and what they did that second in words: "slash x2 1680, 1 miss", "casts Glacial Lance", "heals Brakka 511 (Radiant Mending)". Nothing? It says how long they've been idle |
 | **Casts** | who cast what and when: a lane across the whole fight with a tick per cast (hover for the spell), and their latest spells with how long ago, newest caster on top |
 
