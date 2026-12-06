@@ -59,6 +59,19 @@ Text alerts show for a few seconds (Settings > Alerts), under the bars.
 
 It needs the Discord desktop app running. The first time, Discord asks you to **Authorize**; after that it signs in by itself. It signs in the way Discord's own StreamKit overlay does, so there's no Discord developer app to make. **Settings > Overlay > Sign out** forgets the sign-in. No Discord running: it tries again every 10 seconds.
 
+## Discord Rich Presence
+
+Your Discord profile shows "Playing EverQuest" (or whatever you name it), your name and class, and the zone, or the mob and your DPS while you fight. It needs the Discord desktop app.
+
+Discord only shows a game it knows by an Application ID, so you make a free app of your own once:
+
+1. Go to [discord.com/developers/applications](https://discord.com/developers/applications) and click **New Application**.
+2. Its name is what shows after "Playing" (say, EverQuest). Give it an icon if you like: that's the picture.
+3. Copy the **Application ID** from its General Information page.
+4. Paste it in **Settings > Overlay > Discord Rich Presence** and tick **Show what I'm doing on my Discord profile**. **Zone** and **Fight and DPS** pick what shows.
+
+In Discord, **User Settings > Activity Privacy > Share your detected activities with others** must be on, or nobody sees it. The status line under the ID says how it's going. It's sent again every minute, and cleared when you turn it off or quit. No sign-in is needed.
+
 ## Wayland
 
 The app runs its windows through X11 (XWayland on Wayland desktops), because Wayland lets a window neither stay on top nor place itself. It's automatic.

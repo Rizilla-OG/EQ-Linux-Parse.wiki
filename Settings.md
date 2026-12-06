@@ -17,6 +17,7 @@
 - the exp and AA line
 - floating combat text
 - Discord voice: show who's talking, show everyone in the channel, the Discord status and Sign out
+- Discord Rich Presence: **Show what I'm doing on my Discord profile**, **Zone**, **Fight and DPS**, the Application ID, and its status (see [[Overlays#discord-rich-presence]])
 
 ## Alerts
 - show the Alerts window, how long text stays up, text size
@@ -43,7 +44,8 @@
 
 ## Sharing
 - the Copy for chat format
-- the raid night report's webhook (posts go out part by part, in order)
+- **Post to Discord**: your parse channel's webhook, for the header's **Post to Discord** button (greyed out while empty).
+- **Raid night report**: where the report's **Post** button sends it (one message with a `.txt` per part). Empty: no posting.
 
 ## Boxing
 - add other characters' fights to the parse, **Characters...**

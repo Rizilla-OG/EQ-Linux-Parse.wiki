@@ -13,10 +13,13 @@ Every fight in the open log, newest first. Each mob is its own fight: a fight st
 - Several picked fights show as one parse. DPS counts only the time spent fighting, so gaps between pulls don't drag it down.
 - **Hide fights under 1k damage** keeps the list to real fights.
 - The box above the list switches between the open log and past days in history.
+- The zone picker under the search box (**Every zone**, or one zone) shows only that zone's fights. Pick a zone, then **all** or **kills**: the zone's whole night is one parse. It shows once the log has a "You have entered" line.
+
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/zone-picker.png" width="640" alt="The zone picker set to The Ashen Vault, with its three fights picked and combined into one parse">
 
 ## Header
 
-The fight's name, length, total and raid DPS, and the share buttons: **Copy for chat**, **format...**, **Copy table** and **Copy image** (see [[Sharing]]).
+The fight's name, length, total and raid DPS, and the share buttons: **Copy for chat**, **format...**, **Copy table**, **Copy image** and **Post to Discord** (see [[Sharing]]).
 
 ## Tabs
 

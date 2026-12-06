@@ -34,6 +34,19 @@ Every parser, trigger and timer change comes with a test. Test data uses made-up
 - Every file starts with a comment saying what it's for; comments say why, not what.
 - No shells: child programs start with `posix_spawn` and an argument list.
 
+## Code checks
+
+The source is formatted with clang-format (`.clang-format`) and cppcheck-clean. Turn on the git hooks once per clone:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+- **pre-commit** formats the changed lines you staged and cppchecks the staged files. A finding stops the commit.
+- **pre-merge-commit** runs `tools/run_cppcheck.sh` on the whole repo (about 30 s) before a merge commit.
+
+Run `tools/run_cppcheck.sh` by hand any time. No output means clean. Fix what it finds; don't silence it.
+
 ## Changes
 
 Note every change in `CHANGES.md` under Unreleased.

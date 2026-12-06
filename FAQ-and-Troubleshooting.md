@@ -21,6 +21,12 @@ EverQuest only logs other players' hits within range and through your chat filte
 ### A buff's "fading" alert comes at the wrong time
 Lengths come from the game's spell file, so focus items and AAs that stretch a buff aren't counted: lower the warning in Settings > Buffs, or time it with a trigger. In the Nexus, PoK, the Bazaar and guild zones, timers hold still like the game's.
 
+### The raid night report is missing people
+EverQuest doesn't always list everyone already in the raid when you join. Type `/outputfile raidlist` in game: the report reads the dump from your EverQuest folder and fills them in. See [[Raid Tools]].
+
+### Discord Rich Presence doesn't show
+Check that the Discord desktop app is running, the **Application ID** in Settings > Overlay is your app's (numbers only), and in Discord **User Settings > Activity Privacy > Share your detected activities with others** is on. The status line in Settings says what's wrong. See [[Overlays#discord-rich-presence]].
+
 ### Piper says "Phonemes must be one codepoint"
 See [[Speech]]: delete the longer-than-one-character keys from the voice's `phoneme_id_map`.
 

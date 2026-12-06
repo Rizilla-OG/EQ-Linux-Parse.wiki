@@ -16,13 +16,13 @@ EQ-Linux-Parse reads the log file EverQuest writes as you play and turns it into
 | Page | What's on it |
 |---|---|
 | [[Fight Replay]] | play a fight back second by second, who cast what, export it as a web page |
-| [[Overlays]] | DPS meter, Alerts window, extra alert windows, floating combat text, locking |
+| [[Overlays]] | DPS meter, Alerts window, extra alert windows, floating combat text, Discord voice, Discord Rich Presence, locking |
 | [[Timers]] | your buffs and disciplines, your spells on others, the melee range coach, recasts, spawns, zones that stop buffs |
-| [[Raid Tools]] | raid night report, buff check, loot helper, death recap, personal bests, experience and AA rates |
+| [[Raid Tools]] | raid night report, raid records, buff check, loot helper, death recap, personal bests, experience and AA rates |
 | [[Log Window]] | chat by channel, whole-log search, loot, rolls |
 | [[Boxing]] | triggers and parses from your other characters' logs |
 | [[Speech]] | Piper and espeak-ng, volume, speed |
-| [[Sharing]] | copy for chat, copy table, copy image, webhooks |
+| [[Sharing]] | copy for chat, copy table, copy image, post to Discord, webhooks |
 | [[Settings]] | every setting, section by section |
 | [[Files and Data]] | where everything is kept, backing up and restoring |
 | [[Command Line]] | options, screenshots without a window |

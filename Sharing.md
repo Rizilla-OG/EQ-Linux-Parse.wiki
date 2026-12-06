@@ -25,10 +25,16 @@ Every player and column, tab separated, for a spreadsheet.
 
 The meter table as a PNG on the clipboard, to paste in Discord.
 
+## Post to Discord
+
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/post-to-discord.png" width="640" alt="The picture Post to Discord sends: the whole damage table for Overlord Vexxa, 14 made-up players">
+
+Posts the whole meter table as a picture to your Discord parse channel, every row, with a line naming the fight. It has a webhook of its own: paste it in **Settings > Sharing > Post to Discord** (channel settings > Integrations > Webhooks). With no webhook set, the button is greyed out.
+
 ## Export a replay
 
 The **Replay** tab's **Export replay...** saves the fight as one web page anyone can open in a browser, with no install. See [[Fight Replay]].
 
 ## Webhooks
 
-Triggers can post their text to a Discord webhook, and the raid night report has a **Post** button. Webhooks must be `https://`. Trigger posts are limited to 5 in 10 seconds; the raid report's parts go out one after another, in order, none dropped. `--replay` never posts. A trigger pack's webhook URL is never imported.
+Triggers can post their text to a Discord webhook, the header has **Post to Discord**, and the raid night report has a **Post** button (one message with a `.txt` file per part; see [[Raid Tools]]). Webhooks must be `https://`. Trigger posts are limited to 5 in 10 seconds; the raid report's parts go out one after another, in order, none dropped. `--replay` never posts. A trigger pack's webhook URL is never imported.

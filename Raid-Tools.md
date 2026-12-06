@@ -2,16 +2,41 @@
 
 ## Raid night report
 
-<img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/report.png" width="640" alt="Raid night report">
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/raid-night-report.png" width="640" alt="Raid night report: Raid from 8:00 PM to 8:13 PM, Show and Loot boxes, and the attendance table with made-up names; Velka dropped at 8:06 PM, went linkdead at 8:05 PM and came back at 8:09 PM">
 
-**File > Raid night report...** One night on one page. A night runs 6 am to 6 am, since raids go past midnight.
+**File > Raid night report...** One night on one page. A night runs 6 am to 6 am, since raids go past midnight. Times show as 12-hour (7:30 PM).
 
-- **Kills**: every named mob killed, with zone, time, length, DPS, the top three and deaths. Each death counts once, at the biggest kill going on, since pulls overlap.
-- **Deaths**: every player death and what killed them.
-- **Loot**: who looted what, from whom.
-- **Attendance**: who was at how many kills.
+- **Attendance**: who was in the raid and when, from the raid's join and leave lines. Someone who dropped and came back gets two spans with a gap (`8:00 PM-8:06 PM, 8:09 PM-end`), and the **Linkdead** column says when they went linkdead. **Time** is their time in the raid.
+- **Loot**: who looted what, from whom. The **Loot:** boxes pick which:
+  - **Given**: handed out by the master looter
+  - **Raid targets**: looted off a raid target's corpse (the built-in list, see [Raid records](#raid-records))
+  - **Need/greed rolls**: won on an advanced loot roll (often trash)
+  - **Other**: looted off anything else (trash)
+- **Show:** **Randoms** adds `/random` rolls, grouped by range, best first. **Kills** (every named mob killed, with zone, time, length, DPS, the top three and deaths) and **Deaths** (every player death and what killed them) are off unless ticked.
 
-**Copy text** copies it ready for Discord. **Copy image** copies the window as a picture. **Post** sends it to the webhook you set, split to fit Discord's 2,000 characters; the parts go out one after another, in order, and the window counts down the parts still to go.
+### Raid from / to
+
+The raid's start and end come from its own join and leave lines. To keep an XP group before or after the raid out, type them in **Raid from** and **to**: `7:30 PM`, `7pm` or `19:30` all work, and a time after midnight counts as this night. They are kept per night in `raid_times.txt`. **auto** goes back to the raid's own lines.
+
+### Missing people: the raid roster dump
+
+EverQuest doesn't always list everyone already in the raid when you join, so some people can be missing. Type `/outputfile raidlist` in game. That writes a `RaidRoster_<server>-<date>-<time>.txt` in your EverQuest folder, and the report reads it to fill them in.
+
+### Sharing it
+
+**Copy text** copies it ready for Discord. **Copy image** copies the window as a picture. **Post** sends one message to the webhook you set (Settings > Sharing > Raid night report), with a `.txt` file for each part (attendance, loot, randoms, kills, deaths) instead of many messages.
+
+## Raid records
+
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/raid-records.png" width="640" alt="Raid records window: Overlord Vexxa and Captain Morvane with kills, fastest kill, top DPS and who did it">
+
+**Log > Raid records...** The fastest kill and the top DPS by anyone for each raid target, with the day each was set. **search mobs** narrows the list. Only named kills of 15 seconds or more count.
+
+When a record falls you get an alert, like "Fastest Overlord Vexxa kill: 2:48 (was 3:01)" or "Top DPS on Overlord Vexxa: Ishar 850 (was 794, Ishar)". The first run fills the records from your fight history, oldest day first. They are kept in `records.txt`.
+
+### The raid target list
+
+Raid records, and the report's **Raid targets** loot filter, count only the built-in list of 412 raid bosses and named raid mobs, Classic through Seeds of Destruction. The names come from the [EQProgression](https://www.eqprogression.com/) raid guides; Legacy of Ykesha's come from [Allakhazam](https://everquest.allakhazam.com/)'s zone pages. Case doesn't matter, and `'` and `` ` `` count as the same.
 
 ## Buff check
 
