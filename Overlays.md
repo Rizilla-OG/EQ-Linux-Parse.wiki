@@ -51,6 +51,14 @@ Text alerts show for a few seconds (Settings > Alerts), under the bars.
 
 **Overlay > Floating combat text.** Numbers rise and fade: your damage up the middle (crits bigger, in gold), damage you take on the left in red, heals on you on the right in green, misses and avoids as words. Hits EverQuest writes in the same second start a moment apart, alternating sides, so they don't stack.
 
+## Discord voice
+
+<img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/voice.png" width="240" alt="Discord voice window, unlocked: two made-up names talking, each with a round picture and a green ring">
+
+**Overlay > Discord voice.** While someone talks in your Discord voice channel, their avatar (with a green ring) and name pop up, and fade out a second after they stop. Locked and quiet, it shows nothing. **Settings > Overlay > Show everyone in the channel** lists the whole channel instead, dimmed, with whoever talks lit up. Muted and deafened people get a red mark.
+
+It needs the Discord desktop app running. The first time, Discord asks you to **Authorize**; after that it signs in by itself. It signs in the way Discord's own StreamKit overlay does, so there's no Discord developer app to make. **Settings > Overlay > Sign out** forgets the sign-in. No Discord running: it tries again every 10 seconds.
+
 ## Wayland
 
 The app runs its windows through X11 (XWayland on Wayland desktops), because Wayland lets a window neither stay on top nor place itself. It's automatic.

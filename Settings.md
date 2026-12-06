@@ -16,6 +16,7 @@
 - overlay frame rate in fights (10 to 60, default 30): how often the meter, alerts and combat text redraw
 - the exp and AA line
 - floating combat text
+- Discord voice: show who's talking, show everyone in the channel, the Discord status and Sign out
 
 ## Alerts
 - show the Alerts window, how long text stays up, text size
