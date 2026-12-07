@@ -96,6 +96,10 @@ Sound files play through `pw-play` (PipeWire).
 
 With the AppIndicator library installed (`libayatana-appindicator` on Arch, `libayatana-appindicator3-1` on Ubuntu/Debian) there's a tray icon: show the window, lock the overlays, switch the DPS meter or Alerts window, silence speech, quit. Closing the window then keeps it running in the tray (Settings > General). Without the library there's no tray icon, and everything else works the same.
 
+## curl (optional)
+
+`curl` (`sudo pacman -S curl`, `sudo apt install curl`; most systems already have it) is what EQ-Linux-Parse sends things over the internet with: webhooks and **Post to Discord**, posting the raid night report, Discord avatars in the voice window, and the one-click Piper voice download. Without it those won't work; everything else does.
+
 ## One copy at a time
 
 Only one EQ-Linux-Parse runs at a time. Starting it again (from the menu, say) brings the running one's window to the front instead of opening a second.
