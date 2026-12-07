@@ -50,5 +50,6 @@ A webhook URL is kept in your settings, so treat a backup like your settings: do
 - your `eqlog_<Character>_<server>.txt`
 - `RaidRoster_<server>-<date>-<time>.txt` raid roster dumps (`/outputfile raidlist`) in the EverQuest folder, for the raid night report's attendance
 - EverQuest's `spells_us.txt` and `spells_us_str.txt` (in the game folder, next to `Logs`) for buff, spell and recast lengths
+- EverQuest's class pictures (`uifiles/default/<class>NN.tga`), only when **Class tags** is set to **Icons**. They're read while it runs and never copied or shipped.
 
 It never touches the game itself, its memory or its network traffic.

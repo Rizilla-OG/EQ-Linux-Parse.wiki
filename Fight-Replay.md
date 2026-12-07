@@ -30,7 +30,7 @@ The dropdown next to the speeds picks the view:
 
 On the right, always: the last 5 seconds of hits, heals, casts and deaths, and who was engaged (hit or healed in the last 6 seconds).
 
-Pets count for their owners, as on the meters, and at the fight's end the totals match the Damage tab exactly.
+A pet's damage counts for its owner, as on the meters, and at the fight's end the totals match the Damage tab exactly.
 
 **Casts** needs EverQuest's "begins casting" lines, which show when other players' spells aren't filtered out in game. For anyone whose casts don't show, it lists the spells of theirs that landed instead.
 

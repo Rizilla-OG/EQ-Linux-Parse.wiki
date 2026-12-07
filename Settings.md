@@ -5,10 +5,9 @@
 **File > Settings...** has every setting, in sections. Changes save at once. The menus keep quick toggles for the common ones.
 
 ## General
-- the log being followed, **Open log...**, **Follow newest live log**
-- class colors, class tags, hiding fights under 1k damage
-- text size (takes effect next start)
-- **Tray**: closing the window keeps it running in the tray (see [[Installation]] for what the tray needs)
+- **Log**: the log being followed, **Open log...**, **Follow newest live log**
+- **Tray**: **Start hidden** (the main window starts in the tray, or minimized with no tray icon), and closing the window keeps it running in the tray (see [[Installation]] for what the tray needs)
+- **Meters**: class colors, **Class tags** (**Off**, **Text** or **Icons**, see [[Main Window#class-tags-and-icons]]), hiding fights under 1k damage, text size (takes effect next start)
 
 ## Overlay
 - show the DPS meter, lock in place, hide the meter when there's no fight
@@ -24,10 +23,6 @@
 - death recap, **Show my last death**
 - **Alert windows...**, **Edit triggers...**
 
-## General: tray
-- **Start hidden**: the main window starts in the tray (minimized with no tray icon)
-- closing the window keeps it running in the tray
-
 ## Voice
 - engine, volume, speed, Say hello, Silence
 - Piper folder and voice file
@@ -36,7 +31,7 @@
 - melee range coach
 - recast timers, and saying when they're ready
 - your spells on others, and the warning before they fade
-- spawn bars, saying when one is up, timing every mob
+- spawn bars, saying when one is up, timing every mob, **Spawn timers...**
 
 ## Buffs
 - fading alerts and how many seconds before, buff bars, **Choose buffs...**

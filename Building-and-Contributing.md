@@ -4,10 +4,10 @@
 
 | Folder | What's in it |
 |---|---|
-| `src/` | the parser and engine, no UI: log lines (`eq_log`), fights (`fight`), event records, the session that follows the log, triggers, pack import (EQLogParser JSON, GINA XML), the spell file reader, spawn, exp and personal-best logic |
+| `src/` | the parser and engine, no UI: log lines (`eq_log`), fights (`fight`), event records, the session that follows the log, triggers, pack import (EQLogParser JSON, GINA XML), the spell file reader, spawn, exp and personal-best logic, raid attendance, raid targets and records, the replay and its export |
 | `app/` | the SDL3 + Dear ImGui app: windows, overlays, alerts, speech, settings, every tab and tool window |
 | `tests/` | `tests.cpp` and made-up fixtures (a log, spell files, a trigger pack) |
-| `tools/` | `eqlp_dump`, and `make_demo_log.py` for the made-up demo log |
+| `tools/` | `eqlp_dump`, `make_demo_log.py` for the made-up demo log, `run_cppcheck.sh`, `make_appimage.sh`, `update_install.sh` |
 | `docs/` | the website (GitHub Pages), its screenshots, the demo log |
 | `thirdparty/imgui` | Dear ImGui, unmodified |
 
@@ -49,7 +49,7 @@ Run `tools/run_cppcheck.sh` by hand any time. No output means clean. Fix what it
 
 ## Changes
 
-Note every change in `CHANGES.md` under Unreleased.
+Note every change in `CHANGES.md`, under the next version's heading (there's no "Unreleased").
 
 ## Ideas and bugs
 

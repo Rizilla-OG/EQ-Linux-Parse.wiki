@@ -18,6 +18,8 @@ All overlays are separate see-through windows that stay on top of EverQuest. Pla
 - your **personal best** on this mob while you fight one you have a best on: `PB 312  now 290 (93%)`
 - the **exp and AA rate** line: `AA 6.0/h  next ~4m  81 kills/h` (Settings > Overlay)
 
+With **Overlay > Class tags > Icons**, each row shows its class's picture from your EverQuest folder, moving, each row on its own beat (see [[Main Window#class-tags-and-icons]]). **Overlay** also has **Meter** (damage, healing or tanking), **Rows** and **Background**.
+
 Locked, the meter disappears 30 seconds after the last fight and comes back with the next (**Overlay > Hide the meter when there's no fight**).
 
 It redraws 30 times a second during a fight (10 to 60 in Settings > Overlay) and 10 times a second otherwise, to stay light beside the game.

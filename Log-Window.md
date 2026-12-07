@@ -16,11 +16,11 @@ Right-click any line (here, or what was said in Chat) > **Make trigger from this
 
 ## Loot
 
-Every loot line: when, who, how many, what and from which corpse. Filter by name or item.
+Every loot line: when, who, how many, what and from which corpse. Items given to you ("A Sword was given to you.") are yours. Filter by name or item.
 
 ## Rolls
 
-Every `/random` roll: who rolled, the range and the result. Each round shows with the winner on top.
+Every `/random` roll: who rolled, the range and the result, in the older two-line form or the one line today's client writes. Each round shows with the winner on top.
 
 ## Archiving an old log
 

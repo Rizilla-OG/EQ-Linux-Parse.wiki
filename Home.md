@@ -8,7 +8,7 @@ EQ-Linux-Parse reads the log file EverQuest writes as you play and turns it into
 
 1. [[Installation]]: build it and get a voice for alerts
 2. [[Getting Started]]: turn on logging, open your log, place the overlays
-3. [[Main Window]]: the meters and every tab
+3. [[Main Window]]: the meters, every tab, class tags and icons, how fights are counted
 4. [[Triggers]]: alerts, timers and trigger packs
 
 ## Everything else
@@ -16,7 +16,7 @@ EQ-Linux-Parse reads the log file EverQuest writes as you play and turns it into
 | Page | What's on it |
 |---|---|
 | [[Fight Replay]] | play a fight back second by second, who cast what, export it as a web page |
-| [[Overlays]] | DPS meter, Alerts window, extra alert windows, floating combat text, Discord voice, Discord Rich Presence, locking |
+| [[Overlays]] | DPS meter (with class icons), Alerts window, extra alert windows, floating combat text, Discord voice, Discord Rich Presence, locking |
 | [[Timers]] | your buffs and disciplines, your spells on others, the melee range coach, recasts, spawns, zones that stop buffs |
 | [[Raid Tools]] | raid night report, raid records, buff check, loot helper, death recap, personal bests, experience and AA rates |
 | [[Log Window]] | chat by channel, whole-log search, loot, rolls |

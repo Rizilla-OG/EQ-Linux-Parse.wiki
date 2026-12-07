@@ -14,7 +14,7 @@ Buffs other people put on you get no timer here: make a trigger if you want one.
 
 ## Your spells on others
 
-Your mez, slow, DoTs and buffs on others get purple bars, as long as the spell file says, with "**fading on <target>**" warnings (Settings > Timers). When your buff wears off a player you get "**<spell> worn off <name>**".
+Your mez, slow, DoTs and buffs on others get purple bars, as long as the spell file says, with "**fading on <target>**" warnings (Settings > Timers). When your buff wears off a player you get "**<spell> worn off <name>**". If your spell is interrupted or fizzles, or the target resists it ("a gnoll resisted your Root!"), no bar starts.
 
 ## Melee range coach
 
@@ -26,7 +26,7 @@ EverQuest stops buffs counting down in the Nexus, the Plane of Knowledge, the Ba
 
 ## Recast timers
 
-Your spells and disciplines with a reuse of 10 seconds or more (from the spell file) get a bar until they're ready again, then a "**ready**" alert, spoken for reuses of a minute or more. A fizzle or interrupt drops the bar. Timers still running come back after a restart. Settings > Timers.
+Your spells and disciplines with a reuse of 10 seconds or more (from the spell file) get a bar until they're ready again, then a "**ready**" alert, spoken for reuses of a minute or more. A fizzle, interrupt or resist drops the bar. Timers still running come back after a restart. Settings > Timers.
 
 ## Spawn timers
 

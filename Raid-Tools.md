@@ -14,13 +14,21 @@
   - **Other**: looted off anything else (trash)
 - **Show:** **Randoms** adds `/random` rolls, grouped by range, best first. **Kills** (every named mob killed, with zone, time, length, DPS, the top three and deaths) and **Deaths** (every player death and what killed them) are off unless ticked.
 
+### When you camp, crash or go linkdead
+
+EverQuest drops you from the raid and your log goes quiet, so everyone's time stops there: the log can't see who stayed.
+
+- Back in the raid within 30 minutes (a restart, say): everyone who was in is taken as still there from your rejoin on. The time you were gone counts for nobody.
+- Gone longer: the next raid starts fresh.
+- A raid the log never saw you leave (you camped while EQ-Linux-Parse wasn't running) ends at its last raid line when you join a new one, so its people don't carry over into a raid days later.
+
 ### Raid from / to
 
 The raid's start and end come from its own join and leave lines. To keep an XP group before or after the raid out, type them in **Raid from** and **to**: `7:30 PM`, `7pm` or `19:30` all work, and a time after midnight counts as this night. They are kept per night in `raid_times.txt`. **auto** goes back to the raid's own lines.
 
 ### Missing people: the raid roster dump
 
-EverQuest doesn't always list everyone already in the raid when you join, so some people can be missing. Type `/outputfile raidlist` in game. That writes a `RaidRoster_<server>-<date>-<time>.txt` in your EverQuest folder, and the report reads it to fill them in.
+EverQuest doesn't always list everyone already in the raid when you join, so some people can be missing. Type `/outputfile raidlist` in game. That writes a `RaidRoster_<server>-<date>-<time>.txt` in your EverQuest folder, and the report reads it to fill in the people who were already in the raid before you joined.
 
 ### Sharing it
 

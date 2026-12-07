@@ -16,7 +16,7 @@ It only reads the log file EverQuest writes for you, as EQLogParser and GINA do.
 Yes. Pets, classes and NPC names from any era are learned as they show up.
 
 ### Someone's damage is missing or low
-EverQuest only logs other players' hits within range and through your chat filters. For your own boxes, use [[Boxing]] to count them from their own logs. Pets count for their owner once known: have the pet `/pet who leader`.
+EverQuest only logs other players' hits within range and through your chat filters. For your own boxes, use [[Boxing]] to count them from their own logs. Pets' damage counts for their owner once known: have the pet `/pet who leader`. Until then a summoned pet shows on its own row as "Name (pet)".
 
 ### A buff's "fading" alert comes at the wrong time
 Lengths come from the game's spell file, so focus items and AAs that stretch a buff aren't counted: lower the warning in Settings > Buffs, or time it with a trigger. In the Nexus, PoK, the Bazaar and guild zones, timers hold still like the game's.
@@ -26,6 +26,9 @@ EverQuest doesn't always list everyone already in the raid when you join. Type `
 
 ### Discord Rich Presence doesn't show
 Check that the Discord desktop app is running, the **Application ID** in Settings > Overlay is your app's (numbers only), and in Discord **User Settings > Activity Privacy > Share your detected activities with others** is on. The status line in Settings says what's wrong. See [[Overlays#discord-rich-presence]].
+
+### Class icons don't show
+**Class tags** must be on **Icons** (Settings > General > Meters, or Overlay > Class tags). The pictures come from your own EverQuest folder (`uifiles/default`, next to `Logs`), so the log you follow has to be inside the game's folder. With no EverQuest folder, or for a class with no picture, the text tag ("MNK") shows instead.
 
 ### Piper says "Phonemes must be one codepoint"
 See [[Speech]]: delete the longer-than-one-character keys from the voice's `phoneme_id_map`.
@@ -43,7 +46,7 @@ That's on purpose: one copy at a time. A second start brings the running one to 
 Yes: Replay tab, **Export replay...**. It's one web page that opens in any browser. See [[Fight Replay]].
 
 ### Does anything leave my computer?
-No. No accounts, no telemetry, no update checks. The only exception is a webhook you set up yourself.
+No accounts, no telemetry, no update checks. Only what you turn on yourself talks to anything: webhooks you set up, the Discord voice window and Rich Presence (through your Discord desktop app; voice also downloads people's Discord avatars), and the Piper download in setup.
 
 ### Is there a Windows version?
 Not yet. It's on the roadmap "if there's enough interest". Say so in [Discussions](https://github.com/Rizilla-OG/EQ-Linux-Parse/discussions) (Ideas).

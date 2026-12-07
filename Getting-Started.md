@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/Rizilla-OG/EQ-Linux-Parse/images/setup.png" width="640" alt="The first-run setup window: your log, a voice, the overlays">
 
-The first time you start it, a **setup window** walks you through the steps below: your log, a voice (with a one-click download of Piper) and the overlays. You can open it again any time from **File > Setup**. The rest of this page covers the same ground in more detail.
+The first time you start it, a **setup window** walks you through the steps below: your log, a voice (with a one-click download of Piper) and the overlays. You can open it again any time from **File > Setup...**. The rest of this page covers the same ground in more detail.
 
 ## 1. Turn on logging in EverQuest
 
@@ -31,7 +31,7 @@ The overlays start **unlocked**: each shows a gold frame and sample text. Drag t
 
 ## 5. Tell it about your pets
 
-Pet damage counts for its owner. Pets are learned from log lines on their own, and you can teach one at once: target it and type `/pet who leader` (have your pet say it). Pets are saved for good, since a pet's name never changes.
+Pet damage counts for its owner (the hits a pet takes, and its deaths, stay on its own row). Pets are learned from log lines on their own, and you can teach one at once: target it and type `/pet who leader` (have your pet say it). Pets are saved for good, since a pet's name never changes.
 
 ## 6. Triggers
 
