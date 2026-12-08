@@ -20,8 +20,9 @@ Plain text matches anywhere in the line, in any case. Tick **Regex** for full PC
 | `{N>=50}` `{10<=N2<20}` | a number that must pass the test |
 | `{TS}` | a time like `90`, `1:30` or `2m:10s`; it sets the timer's length |
 | `(?<who>...)` | a regex named group: `{who}` |
+| `(...)` | a regex group with no name: `{1}`, `{2}`... |
 | `{L}` | the whole line |
-| `{COUNTER}` | how many times it fired in a row (gaps under 10 s) |
+| `{COUNTER}` | how many times it fired close together: within 0.75 s of the first by default (set per trigger; tick **Each fire restarts it** for GINA's way of counting) |
 | `{var:name}` | a variable another trigger set or counted |
 
 **Line before**: a second pattern the line just before must match.
@@ -31,9 +32,10 @@ Plain text matches anywhere in the line, in any case. Tick **Regex** for full PC
 - **Show**: text in the Alerts window (or its own **Window**)
 - **Say**: spoken (see [[Speech]])
 - **Sound**: a sound file, played through PipeWire
-- **Timer**: seconds (or `{TS}`), a bar name, a warning some seconds before the end with its own text and speech, a **cancel** line that ends it early, and what to do when it fires again: restart the bar, or ignore the new one
+- **Timer**: seconds (or `{TS}`), a bar name, a warning some seconds before the end with its own text and speech (skipped when it's as long as the timer), and what to do when it fires again: restart the bar, or ignore the new one. **Repeats** start the bar over and fire the trigger's own text again each time round
+- **Ends early**: lines that stop the timer. Codes from the line that started it are filled in, so with `{S} has been mesmerized.` and an end line `{S} has been slain`, one mob dying ends only that mob's bar. **Early show** and **Early say** are what it shows and says then; left empty it uses the end text, and `{null}` says nothing
 - **Lockout**: don't fire again for this long
-- **Priority**: urgent ones show in red and cut off other speech
+- **Priority**: 1 is most urgent. A trigger's speech drops less urgent lines still waiting and cuts off a less urgent line being said; lines as urgent or more wait their turn (as in EQLogParser). Urgent ones show in red
 - **Characters**: only for these characters (`Rizilla, Fennick`), empty for everyone
 - **Variable**: set, add (count) or clear one, shown as `{var:name}`
 - **Only if**: a condition on a variable, like `adds >= 3` or `phase == two`
@@ -54,7 +56,7 @@ Timer     30 s  "Next Shadow Tempest"
 
 **Import...** in the editor takes:
 
-- **EQLogParser** `.tgf` packs (also `.tgf.gz`), with folders, timers, warnings, cancel lines, sounds and speech. A 2,700-trigger raid pack runs with no slowdown.
+- **EQLogParser** `.tgf` packs (also `.tgf.gz`), with folders, timers (fast countdowns too), warnings, cancel lines and their own text, `{COUNTER}` windows, sounds and speech. A 2,700-trigger raid pack runs with no slowdown.
 - **GINA** `.gtp` packages.
 
 Imported triggers come in **switched off**; tick the folders you want, then Save. A pack's webhook URL is never imported, so a pack can't send your log anywhere.
