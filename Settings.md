@@ -10,7 +10,7 @@
 - **Meters**: class colors, **Class tags** (**Off**, **Text** or **Icons**, see [[Main Window#class-tags-and-icons]]), hiding fights under 1k damage, text size (takes effect next start)
 
 ## Overlay
-- show the DPS meter, lock in place, hide the meter when there's no fight
+- show the DPS meter, lock in place, hide the meter when there's no fight; its damage DPS over the whole fight (SDPS) or each player's own time (DPS)
 - what it shows (damage, healing, tanking), rows, background opacity
 - overlay frame rate in fights (10 to 60, default 30): how often the meter, alerts and combat text redraw
 - the exp and AA line

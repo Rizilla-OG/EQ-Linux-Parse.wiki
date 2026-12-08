@@ -25,7 +25,7 @@ The fight's name, length, total and raid DPS, and the share buttons: **Copy for 
 
 | Tab | Shows |
 |---|---|
-| **Damage** | per player: total, DPS, share, melee, spell/DoT, damage shield, biggest hit. Click a name for their abilities, each with its kind (Melee, Direct Damage, DoT Tick, Proc, Bane, Damage Shield, Reverse DS, Other Damage); **By type** adds them up per kind. It also shows how much of the fight they spent swinging, and for you how many swings failed for range or sight. |
+| **Damage** | per player: total, **DPS** (over their own time: first to last hit, hover it to see how long), **SDPS** (over the whole fight), share, melee, spell/DoT, damage shield, biggest hit. Click a name for their abilities, each with its kind (Melee, Direct Damage, DoT Tick, Proc, Bane, Damage Shield, Reverse DS, Other Damage); **By type** adds them up per kind. It also shows how much of the fight they spent swinging, and for you how many swings failed for range or sight. |
 | **Healing** | per healer: healed, heals per second, overheal, top heal. Pick one to see heals by spell and whom they healed. |
 | **Tanking** | damage taken (melee and spell), hits, **Avoid %** (swings avoided by miss, dodge, parry, riposte and block), healing received and deaths. Pick one to see who hit them. |
 | **Charts** | damage, healing or damage taken per second across the fight (smoothing, top players or picked ones), and a hit-size chart with crits in gold. |
@@ -63,6 +63,7 @@ The pictures are read while it runs from your own EverQuest folder (`uifiles/def
 
 These rules were checked line by line against [EQLogParser](https://github.com/kauffman12/EQLogParser) (by kauffman12), and mostly count the way it does.
 
+- **DPS and SDPS** are named as in EQLogParser. SDPS divides by the whole fight, so someone who came in late or died early looks low. DPS divides by each player's own time, from their first hit to their last; across combined fights, fights 6 s or less apart count as one stretch. **Copy table** has both.
 - **Fight time** starts at the first hit on the mob, not when it first swung at the puller, so a slow pull doesn't drag DPS down. Hits in the same second as the kill still count in that fight.
 - **Deaths** go to the fight with the mob that killed them.
 - **Pets**: a pet's damage counts for its owner, but the hits it takes and its deaths stay on its own row (``Bob`s warder``), so they don't pile onto the owner's tanking. Only real pet names count as pets: ending in `` `s pet ``, `` `s warder ``, `` `s ward ``, `` `s familiar `` or `` `s mount ``. A summoned pet whose owner isn't known yet shows as "Vobn (pet)"; once the pet says "My leader is..." (`/pet who leader`), it folds into its owner.
