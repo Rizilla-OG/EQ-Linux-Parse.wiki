@@ -28,10 +28,11 @@ The fight's name, length, total and raid DPS, and the share buttons: **Copy for 
 | **Damage** | per player: total, **DPS** (over their own time: first to last hit, hover it to see how long), **SDPS** (over the whole fight), share, and **HT**, **MB** or **LB** after a name for each Harm Touch, Mana Burn or Life Burn they landed (as EQLogParser marks them; hover for counts), melee, spell/DoT, damage shield, biggest hit. Click a name for their abilities, each with its kind (Melee, Direct Damage, DoT Tick, Proc, Bane, Damage Shield, Reverse DS, Other Damage); **By type** adds them up per kind. It also shows how much of the fight they spent swinging, and for you how many swings failed for range or sight. |
 | **Healing** | per healer: healed, heals per second, overheal, top heal. Pick one to see heals by spell and whom they healed. |
 | **Tanking** | damage taken (melee and spell), hits, **Avoid %** (swings avoided by miss, dodge, parry, riposte and block), healing received and deaths. Pick one to see who hit them. |
-| **Charts** | damage, healing or damage taken per second across the fight (smoothing, top players or picked ones), and a hit-size chart with crits in gold. |
+| **Charts** | damage, healing or damage taken per second across the fight (smoothing, top players or picked ones), and a hit-size chart with crits in gold. The picked player's disciplines show as green bands while they were up. |
 | **Timeline** | one row per player: a mark for every spell, song and discipline, a red cross for each death. Filter by spell. |
 | **Hits & deaths** | who died, what killed them and the 20 seconds before; anyone's hit log, hit by hit. |
-| **Casts** | who cast what and how often; spells, songs and abilities counted apart. |
+| **Casts** | who cast what and how often; spells, songs and abilities counted apart. Tick **Disciplines** for everyone's discs in the fight: times, when, how long they were up, and DPS while up against the rest. |
+| **Player breakdown** | click a name: their abilities, plus hits by tag (Riposte, Flurry, Rampage, Double Bow Shot...; hover for damage share) and each discipline they used, when, and their DPS while it was up against the rest of the fight. |
 | **NPCs** | each mob's damage taken, avoidance, resists, taunts and who hurt it most. Click a mob for **Your spells by resist type**: how many of your (and your pets') spells of each type (fire, cold, magic...) landed on it and how many it resisted, so you can see what works on it. |
 | **Replay** | play the fight back second by second; see [[Fight Replay]]. |
 
