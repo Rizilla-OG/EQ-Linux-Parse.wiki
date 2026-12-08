@@ -32,7 +32,7 @@ It redraws 30 times a second during a fight (10 to 60 in Settings > Overlay) and
 
 - trigger timers
 - your spells on others (purple)
-- buffs on you (optional bars, green)
+- buffs on you (green) and your spells on others (purple), from the buff triggers
 - spawn timers and recast timers
 - your other characters' timers, tagged `[Name]`
 - the **death recap** when you die

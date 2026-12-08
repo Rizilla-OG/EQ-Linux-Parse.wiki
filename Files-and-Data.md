@@ -11,7 +11,7 @@ Everything is plain text, so you can back it up, read it or share it.
 | `pets.txt` | pets and their owners |
 | `classes.txt` | players' classes |
 | `mob_spells.txt` | named mobs' spells and their timing |
-| `buffs.txt` | which buffs alert or show a bar |
+| `buffs.txt` | buffs seen on you (the Buffs tab's list; timers themselves are triggers in `triggers.txt`) |
 | `buff_casters.txt` | how long each caster's buffs last on you |
 | `my_spell_lengths.txt` | how long your spells last on others, per character |
 | `spells_on_others.txt` | which of your spells on others show and warn |

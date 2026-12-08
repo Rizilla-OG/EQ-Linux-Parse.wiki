@@ -34,8 +34,7 @@
 - spawn bars, saying when one is up, timing every mob, **Spawn timers...**
 
 ## Buffs
-- fading alerts and how many seconds before, buff bars, **Choose buffs...**
-- zones that stop buffs
+- **Buff timers...** opens the trigger editor's Buffs tab: buff timers are triggers (see [[Timers]])
 
 ## Sharing
 - the Copy for chat format

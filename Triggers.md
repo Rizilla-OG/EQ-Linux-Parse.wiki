@@ -37,7 +37,7 @@ Plain text matches anywhere in the line, in any case. Tick **Regex** for full PC
 - **Lockout**: don't fire again for this long
 - **Priority**: 1 is most urgent. A trigger's speech drops less urgent lines still waiting and cuts off a less urgent line being said; lines as urgent or more wait their turn (as in EQLogParser). Urgent ones show in red
 - **Characters**: only for these characters (`Rizilla, Fennick`), empty for everyone
-- **Variable**: set, add (count) or clear one, shown as `{var:name}`
+- **Variable**: set, add (count) or clear one, shown as `{var:name}`. A set can **forget after** some seconds, and the name can hold codes (`cast {spell}`)
 - **Only if**: a condition on a variable, like `adds >= 3` or `phase == two`
 - **Webhook**: post its text to a Discord webhook (https only)
 
@@ -71,10 +71,9 @@ Things that could be private stay out of a shared pack: webhook addresses are ne
 
 ## Triggers you don't need to write
 
-These come built in, no trigger needed (see [[Timers]]):
+These come built in, no trigger needed (see [[Timers]]): recasts, spawns and the melee range coach.
 
-- your own buffs and disciplines fading, and "worn off" when your buff drops off someone
-- your spells on others, recasts, spawns
+Buff timers are triggers you make in one click: the editor's **Buffs** tab makes them from the game's spell file (your buffs and disciplines, your spells on others, "worn off" alerts). See [[Timers]].
 
 ## A trigger from a log line
 

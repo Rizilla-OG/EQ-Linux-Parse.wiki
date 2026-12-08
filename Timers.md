@@ -6,23 +6,25 @@ Every timer shows as a bar in the Alerts window. Most need no setup: they come f
 
 Mob spells are timed by your triggers (see [[Triggers]]): import a raid pack, or right-click a cast line in the [[Log Window]] to make a trigger from it. Since v0.2.1 nothing is learned or timed on its own.
 
-## Your buffs and disciplines
+## Buff timers are triggers
 
-Your own buffs are found through the spell file and timed for as long as it says. A buff counts as yours when you began casting it just before it landed, or when every spell with that landing text is self-only (disciplines, self AAs: they have no cast line, and nobody else can put them on you). A "**<buff> fading**" alert comes before it wears off (Settings > Buffs: how many seconds before). Bars are optional; pick which buffs alert or show a bar in the trigger editor's **Buffs** tab.
+Since v0.2.4 buff timers are ordinary triggers, the way EQLogParser and GINA do them. Make them in **Triggers > Buffs** (the trigger editor's second tab); they go into the **Buffs** folders of the trigger list, where you can change, share and export them, then **Save**. Lengths come from the game's spell file.
 
-Buffs other people put on you get no timer here: make a trigger if you want one. Each discipline you start also gets a green mark on the [[Fight Replay]] scrub bar.
+The tab lists the buffs seen on you, your spells seen on others and the "worn off" lines from your log, each with **Make trigger** (or **Make all N shown**), and a search of the whole spell file for anything else. The two sliders set the warning for triggers made from then on: how long before a buff on you fades, and before your spell on others fades. A buff with no set length in the spell file shows "can't time".
 
-## Your spells on others
+- **On you** (green bars): the landing line ("Your feet glow with mystic power.") starts a bar as long as the spell; the wear-off line or your death ends it; "**<buff> fading**" comes before it ends. Landing again restarts it. Disciplines are buffs too.
+- **Your spells on others** (purple bars, one per target): "Druey is surrounded by a brief lupine aura." after your own cast of the spell starts "Spirit of Wolf Druey", with "**fading on <target>**". Your wear-off line, the target's death or your kill ends it.
+- **Worn off**: "**<spell> worn off <name>**" when your spell drops off someone.
 
-Your mez, slow, DoTs and buffs on others get purple bars, as long as the spell file says, with "**fading on <target>**" warnings (Settings > Timers). When your buff wears off a player you get "**<spell> worn off <name>**". If your spell is interrupted or fizzles, or the target resists it ("a gnoll resisted your Root!"), no bar starts.
+Helper triggers in **Buffs / Your casts**, added when needed:
+- **Your last cast** remembers the spell you began casting, for 15 s, so on-others bars start only from your own casts. **Your cast failed** forgets it when it's interrupted, fizzles or is resisted.
+- **Casts seen** remembers for 15 s each spell anyone begins casting. Some buffs land with the same line as other spells of other lengths (bard songs: "You feel replenished."); their triggers start only when someone was seen casting that spell. Spells that land with the same line and last as long share one trigger.
+
+When you first start v0.2.4, your earlier picks (buffs that spoke or showed a bar, your spells on others, worn-off alerts) are turned into triggers once. Timers don't carry over a restart, and they don't hold still in the Nexus or PoK (EQLogParser's don't either). Each discipline you start still gets a green mark on the [[Fight Replay]] scrub bar.
 
 ## Melee range coach
 
 Three "Your target is too far away" (or "You cannot see your target") within 6 seconds and it says "**too far**" (or "**can't see**"), at most every 15 seconds. Settings > Timers > Melee > **Range coach**.
-
-## Zones that stop buffs
-
-EverQuest stops buffs counting down in the Nexus, the Plane of Knowledge, the Bazaar, the Guild Lobby, guild halls and the Barter Hall. Timers here hold still there too, and pick up when you leave. The list is in Settings > Buffs (parts of zone names, split by `;`).
 
 ## Recast timers
 

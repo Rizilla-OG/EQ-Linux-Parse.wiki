@@ -19,7 +19,7 @@ Yes. Pets, classes and NPC names from any era are learned as they show up.
 EverQuest only logs other players' hits within range and through your chat filters. For your own boxes, use [[Boxing]] to count them from their own logs. Pets' damage counts for their owner once known: have the pet `/pet who leader`. Until then a summoned pet shows on its own row as "Name (pet)".
 
 ### A buff's "fading" alert comes at the wrong time
-Lengths come from the game's spell file, so focus items and AAs that stretch a buff aren't counted: lower the warning in Settings > Buffs, or time it with a trigger. In the Nexus, PoK, the Bazaar and guild zones, timers hold still like the game's.
+Lengths come from the game's spell file, so focus items and AAs that stretch a buff aren't counted: change that buff's trigger (its timer length or warning) in the Buffs folders of the trigger list.
 
 ### The raid night report is missing people
 EverQuest doesn't always list everyone already in the raid when you join. Type `/outputfile raidlist` in game: the report reads the dump from your EverQuest folder and fills them in. See [[Raid Tools]].
