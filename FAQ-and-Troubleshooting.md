@@ -7,7 +7,7 @@ Play EverQuest **windowed** or **borderless windowed**. Fullscreen covers everyt
 Yes, through XWayland. Wayland doesn't let a window stay on top or place itself, so the app uses X11 for its windows. It's automatic.
 
 ### My log is huge. Will it be slow?
-At start it reads only the last 128 MB (about two seconds), then follows new lines. **File > Archive old log...** zips the old part away (with EverQuest closed).
+At start it reads only the last 128 MB, then follows new lines. The windows show right away while it reads (a progress bar in the status line; about a second for 90 MB). **File > Archive old log...** zips the old part away (with EverQuest closed).
 
 ### Is it allowed?
 It only reads the log file EverQuest writes for you, as EQLogParser and GINA do. It never touches the game's memory or network traffic.

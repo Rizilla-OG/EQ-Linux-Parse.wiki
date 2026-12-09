@@ -19,6 +19,7 @@ The tab lists the buffs seen on you, your spells seen on others and the "worn of
 Helper triggers in **Buffs / Your casts**, added when needed:
 - **Your last cast** remembers the spell you began casting, for 15 s, so on-others bars start only from your own casts. **Your cast failed** forgets it when it's interrupted, fizzles or is resisted.
 - **Casts seen** remembers for 15 s each spell anyone begins casting. Some buffs land with the same line as other spells of other lengths (bard songs: "You feel replenished."); their triggers start only when someone was seen casting that spell. Spells that land with the same line and last as long share one trigger.
+- These three switch on and off by themselves: on while any trigger that needs them is on, so ticking an on-others timer in the list is enough.
 
 When you first start v0.2.4, your earlier picks (buffs that spoke or showed a bar, your spells on others, worn-off alerts) are turned into triggers once. Buffs already up when you start get their bars back from the log's last 4 hours. Timers don't hold still in the Nexus or PoK (EQLogParser's don't either). Each discipline you start still gets a green mark on the [[Fight Replay]] scrub bar.
 
