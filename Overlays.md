@@ -63,14 +63,21 @@ It needs the Discord desktop app running. The first time, Discord asks you to **
 
 ## Discord Rich Presence
 
-Your Discord profile shows "Playing EverQuest" (or whatever you name it), your name and class, and the zone, or the mob and your DPS while you fight. It needs the Discord desktop app.
+Your Discord profile shows "Playing EverQuest" (or whatever you name it), your name and class, and a line you pick:
+
+- **Average DPS** (the default) or **Average heals**: yours over your last 30 fights (change the number under it), total over total time, so long fights count most. "12.3k avg DPS, last 30 fights".
+- **Zone**: "In Vex Thal".
+- **This fight's DPS**: live while you fight, the zone between fights.
+- **Custom**: your own text. Codes: `{dps}` and `{hps}` your averages, `{zone}` where you are, `{fights}` how many fights the DPS covers. "{dps} avg DPS in {zone}".
+
+**"Fighting <mob>" while fighting** puts the mob in front while you fight: "Fighting Emperor Ssraeshza, 12.3k avg DPS, last 30 fights". It needs the Discord desktop app.
 
 Discord only shows a game it knows by an Application ID, so you make a free app of your own once:
 
 1. Go to [discord.com/developers/applications](https://discord.com/developers/applications) and click **New Application**.
 2. Its name is what shows after "Playing" (say, EverQuest). Give it an icon if you like: that's the picture.
 3. Copy the **Application ID** from its General Information page.
-4. Paste it in **Settings > Overlay > Discord Rich Presence** and tick **Show what I'm doing on my Discord profile**. **Zone** and **Fight and DPS** pick what shows.
+4. Paste it in **Settings > Overlay > Discord Rich Presence** and tick **Show what I'm doing on my Discord profile**. **Shows** picks the line.
 
 In Discord, **User Settings > Activity Privacy > Share your detected activities with others** must be on, or nobody sees it. The status line under the ID says how it's going. It's sent again every minute, and cleared when you turn it off or quit. No sign-in is needed.
 
