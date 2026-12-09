@@ -35,7 +35,7 @@ Your spells and disciplines with a reuse of 10 seconds or more (from the spell f
 <img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/spawns.png" width="640" alt="Spawn timers window">
 
 **Log > Spawn timers...** Every named mob killed by a player or pet is noted with the zone you were in. The shortest time between two kills of the same mob becomes its respawn (at least 2 minutes, so two up at once don't count), or type one in (`6:40`, `18` for minutes, `1:02:00`).
-
+- Bars for mobs in your zone, "X soon" 30 s before and "X is up" when it's up. **Show when one is up** turns that text off, **Say when one is up** speaks it.
 - Bars for mobs in your zone, "X soon" 30 s before and "X is up" when it's up.
 - **killed now** starts one by hand, **forget** removes one.
 - **Time every mob** (Settings > Timers) includes trash too.
