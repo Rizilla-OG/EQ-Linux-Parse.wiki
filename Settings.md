@@ -19,7 +19,7 @@
 - Discord Rich Presence: **Show what I'm doing on my Discord profile**, **Shows** (average DPS, average heals, zone, this fight's DPS or custom text), **Last fights**, **"Fighting <mob>" while fighting**, the Application ID, and its status (see [[Overlays#discord-rich-presence]])
 
 ## Alerts
-- show the Alerts window, how long text stays up, text size
+- show the Alerts window, **Show bars for buffs on you** (off: no green bars, fading warnings still go), how long text stays up, text size
 - death recap, **Show my last death**
 - **Alert windows...**, **Edit triggers...**
 
