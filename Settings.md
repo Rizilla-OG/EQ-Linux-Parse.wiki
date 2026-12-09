@@ -16,7 +16,7 @@
 - the exp and AA line
 - floating combat text
 - Discord voice: show who's talking, show everyone in the channel, the Discord status and Sign out
-- Discord Rich Presence: **Show what I'm doing on my Discord profile**, **Zone**, **Fight and DPS**, the Application ID, and its status (see [[Overlays#discord-rich-presence]])
+- Discord Rich Presence: **Show what I'm doing on my Discord profile**, **Shows** (average DPS, average heals, zone, this fight's DPS or custom text), **Last fights**, **"Fighting <mob>" while fighting**, the Application ID, and its status (see [[Overlays#discord-rich-presence]])
 
 ## Alerts
 - show the Alerts window, how long text stays up, text size
