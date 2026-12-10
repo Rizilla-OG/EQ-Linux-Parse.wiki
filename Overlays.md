@@ -8,12 +8,13 @@ All overlays are separate see-through windows that stay on top of EverQuest. Pla
 
 - **Unlocked**: each overlay shows a gold frame, a title and samples. Drag to move, drag the corner to resize.
 - **Overlay > Lock in place**: frames go away, the mouse clicks through to the game, and each overlay draws only what it's showing. With nothing to show, it's fully invisible.
+- **Overlay > Hide all overlays** (also in the tray menu): hides every overlay at once (meter, Alerts windows, floating combat text, Discord voice). Untick it and each comes back where it was, with its own switch as before.
 
 ## DPS meter
 
 <img src="https://raw.githubusercontent.com/Rizilla-OG/EQ-Linux-Parse/master/docs/assets/img/overlay-live.png" width="300" alt="The DPS meter over the game">
 
-**Overlay > Show overlay.** The current fight (or "last: ..." after it) in class colors with you outlined. Click the DPS/HEAL/TANK button on it (unlocked) to switch. Its DPS is over the whole fight (SDPS) unless you tick **Overlay > DPS over each player's own time** (also in Settings > Overlay). Under the title it can show:
+**Overlay > DPS meter.** The current fight (or "last: ..." after it) in class colors with you outlined. Click the DPS/HEAL/TANK button on it (unlocked) to switch. Its DPS is over the whole fight (SDPS) unless you tick **Overlay > DPS over each player's own time** (also in Settings > Overlay). Under the title it can show:
 
 - your **personal best** on this mob while you fight one you have a best on: `PB 312  now 290 (93%)`
 - the **exp and AA rate** line: `AA 6.0/h  next ~4m  81 kills/h` (Settings > Overlay)

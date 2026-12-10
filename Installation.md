@@ -94,7 +94,7 @@ Sound files play through `pw-play` (PipeWire).
 
 ## The system tray (optional)
 
-With the AppIndicator library installed (`libayatana-appindicator` on Arch, `libayatana-appindicator3-1` on Ubuntu/Debian) there's a tray icon: show the window, lock the overlays, switch the DPS meter or Alerts window, silence speech, quit. Closing the window then keeps it running in the tray (Settings > General). Without the library there's no tray icon, and everything else works the same.
+With the AppIndicator library installed (`libayatana-appindicator` on Arch, `libayatana-appindicator3-1` on Ubuntu/Debian) there's a tray icon: show the window, lock the overlays, hide all overlays, switch the DPS meter or Alerts window, silence speech, quit. Closing the window then keeps it running in the tray (Settings > General). Without the library there's no tray icon, and everything else works the same.
 
 ## curl (optional)
 

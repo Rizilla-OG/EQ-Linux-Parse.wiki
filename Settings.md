@@ -31,7 +31,7 @@
 - melee range coach
 - recast timers, and saying when they're ready
 - your spells on others, and the warning before they fade
-- spawn bars, saying when one is up, timing every mob, **Spawn timers...**
+- spawn bars, showing and saying when one is up, timing every mob, **Spawn timers...**
 
 ## Buffs
 - **Buff timers...** opens the trigger editor's Buffs tab: buff timers are triggers (see [[Timers]])

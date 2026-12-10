@@ -24,7 +24,7 @@ The overlays sit on top of the game window. Fullscreen EverQuest covers them, so
 
 The overlays start **unlocked**: each shows a gold frame and sample text. Drag them where you want them and resize from the corner, then choose **Overlay > Lock in place**. Locked, they're see-through, the mouse clicks straight through to EverQuest, and they're invisible while they have nothing to show.
 
-- **DPS meter**: Overlay > Show overlay
+- **DPS meter**: Overlay > DPS meter
 - **Alerts window**: Triggers > Show alerts window
 - **Floating combat text**: Overlay > Floating combat text
 - **More alert windows**: Triggers > Alert windows...
