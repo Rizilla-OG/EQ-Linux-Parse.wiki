@@ -8,7 +8,7 @@ All overlays are separate see-through windows that stay on top of EverQuest. Pla
 
 - **Unlocked**: each overlay shows a gold frame, a title and samples. Drag to move, drag the corner to resize.
 - **Overlay > Lock in place**: frames go away, the mouse clicks through to the game, and each overlay draws only what it's showing. With nothing to show, it's fully invisible.
-- **Overlay > Hide all overlays** (also in the tray menu): hides every overlay at once (meter, Alerts windows, floating combat text, Discord voice). Untick it and each comes back where it was, with its own switch as before.
+- **Overlay > Hide all overlays** (also in the tray menu): hides every overlay at once (meter, Alerts windows, floating combat text, Discord voice). Untick it and each comes back where it was, with its own switch as before. They stay on top of the game as before.
 
 ## DPS meter
 
